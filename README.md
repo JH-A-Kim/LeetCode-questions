@@ -138,10 +138,12 @@ Leetcode problem
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
@@ -237,6 +239,7 @@ Leetcode problem
 | [0002-add-two-numbers](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0023-merge-k-sorted-lists) |
 | [0138-copy-list-with-random-pointer](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0143-reorder-list) |
@@ -266,4 +269,12 @@ Leetcode problem
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0146-lru-cache) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/JH-A-Kim/LeetCode-questions/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
