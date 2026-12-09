@@ -6,6 +6,7 @@
 #         self.right = right
 class Solution:
     def maxDepth(self, root: Optional[TreeNode]) -> int:
+        # we go to the floor and then recursively iterate back up taking the max value or whatever is larger at each step
         if not root:
             return 0
 
